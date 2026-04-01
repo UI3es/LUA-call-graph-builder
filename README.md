@@ -1,4 +1,4 @@
-lua_callgraph.py  —  Lua call graph builder → PlantUML
+lua_callgraph.py  —  Lua call graph builder → [planttext](https://www.planttext.com/)
 
 Положи рядом с .lua файлами. Запусти через PyCharm (Run / F5).
 Результат: map.puml рядом со скриптом.
